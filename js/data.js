@@ -657,7 +657,7 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
     },
 
     /* ========== 市场指数（2026-08-04 A股盘中 + 8.3 美股收盘） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                marketIndices: [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    marketIndices: [
         { name: "上证指数", code: "SH000001", value: "3606.49", change: "+3.73%", market: "A股", updateTime: "2026-11-29 实时" },
         { name: "深证成指", code: "SZ399001", value: "10814.02", change: "+7.24%", market: "A股", updateTime: "2026-11-29 实时" },
         { name: "创业板指", code: "SZ399006", value: "2443.96", change: "+11.61%", market: "A股", updateTime: "2026-11-29 实时" },
@@ -669,70 +669,70 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
     ],
 
     /* ========== 真实财经资讯（2026-08-04更新，含原文链接） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                marketNews: [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    marketNews: [
         {
-            title: "特朗普称美国证交会很快将强制用SI指代人工智能",
-            summary: "特朗普在社交平台发文称，美国证券交易委员会主席保罗·阿特金斯很快会出台规定，强制要求将人工智能称作超级智能。 “我们出色的证交会主席保罗·阿特金斯...",
+            title: "优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化",
+            summary: "新浪科技讯 11月29日下午消息，优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化。产品融合VLA大模型...",
+            source: "新浪科技",
+            date: "2026-11-29",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuah8628306.shtml"
+        },
+        {
+            title: "广汽丰田485起智能泊车赔付公开，汉兰达9X明年一季度亮相",
+            summary: " 新浪科技讯 11月29日下午消息，近日，第二十四届广州国际汽车展览会启幕。广汽丰田以“时间给你的新答案”为主题举行发布会。",
+            source: "新浪科技",
+            date: "2026-11-29",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuap0554845.shtml"
+        },
+        {
+            title: "广汽集团全品牌亮相2026广州车展",
+            summary: "新浪科技讯 11月29日下午消息，近日，第二十四届广州国际汽车展览会启幕。 主场作战的广汽集团携旗下传祺、昊铂、埃安、启境、广汽本田、广汽丰田六大品牌...",
+            source: "新浪科技",
+            date: "2026-11-29",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuam3778026.shtml"
+        },
+        {
+            title: "币安拟扩大股票交易业务 加码布局传统金融",
+            summary: " 全球最大的加密货币交易所币安计划提供香港上市股票和ETF的交易服务，在寻求拓展数字资产以外业务之际，进一步加码传统金融领域。",
             source: "环球市场播报",
             date: "2026-11-29",
             tag: "A股",
-            url: "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakuam3768647.shtml"
         },
         {
-            title: "美国AI数据中心建设热潮 加剧全美建筑劳动力紧张局面",
-            summary: "美国总统特朗普此前表示，美国企业若在美国境外建设数据中心，将会面临高额税收。 “有很多地区迫切想要引进数据中心，这些地方条件优越，能源供给充足，各项配套齐全。",
+            title: "谷歌暂停比利时AI数据中心“违规施工”",
+            summary: "比利时当局认定该项目属于非法建设，谷歌表示已暂停法尔谢讷工地施工，等待进一步指引。瓦隆大区政府发言人称，谷歌缺少合规规划许可，属于重大违规。",
             source: "环球市场播报",
             date: "2026-11-29",
             tag: "行业",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkaisqu8952572.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakpup3829149.shtml"
         },
         {
-            title: "特朗普背书的加密代币隔夜暴跌50%",
-            summary: " 世界自由金融的WLFI代币隔夜价值缩水约50%，从0.039美元跌至0.018美元。这款由特朗普家族支持的加密货币自2025年9月开始交易以来，累计跌幅已经超过90%。",
-            source: "滚动播报",
+            title: "前OpenAI研究员看好Anthropic成最赚钱公司 预测大量“天外黄金”将冲击金价",
+            summary: "一位投资人认为，文艺复兴画作的价值将会暴涨。 这位投资人就是利奥波德·阿申布伦纳，前OpenAI研究员。今年7月AI股大跌期间，他旗下对冲基金濒临崩盘...",
+            source: "环球市场播报",
+            date: "2026-11-29",
+            tag: "行业",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakinf0023987.shtml"
+        },
+        {
+            title: "三星明年1月推出首款自研人形机器人 计划先在自有生产基地投用",
+            summary: "行业消息称，三星电子将于明年1月在拉斯维加斯举办的全球规模最大消费电子及IT展会——2027年国际消费电子展（CES）上，推出首款自研人形机器人。",
+            source: "环球市场播报",
             date: "2026-11-29",
             tag: "A股",
-            url: "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkainhs7057948.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakine9968491.shtml"
         },
         {
-            title: "伊朗驻德国大使与伊朗外长举行会晤",
-            summary: " 伊朗驻德国大使周六与外交部长阿拉格齐举行会晤。会晤期间，大使就其负责领域的最新进展、双边关系发展情况以及双边关系议程上最重要的计划作了汇报。",
+            title: "韩国金融机构周日磋商股市稳定基金细则 规模有望扩至20万亿韩元",
+            summary: "业内消息称，韩国多家金融机构将于周日开会，研讨股市稳定基金的相关细则。 此前承诺向该股市稳定基金出资的金融机构，将讨论能否动用新冠疫情期间承诺的出资额度。",
             source: "环球市场播报",
-            date: "2026-11-28",
-            tag: "宏观",
-            url: "https://finance.sina.com.cn/7x24/2026-11-28/doc-inkaifyy9151333.shtml"
-        },
-        {
-            title: "伊朗：在霍尔木兹海峡上空击落一架侦察无人机",
-            summary: "伊朗军方周六表示，其防空部队在霍尔木兹海峡和波斯湾水域上空击落了一架敌方侦察无人机。 军方在一份声明中称，该无人机被“伊朗综合防空网络下运行的国产防空系统”发现并...",
-            source: "环球市场播报",
-            date: "2026-11-28",
-            tag: "宏观",
-            url: "https://finance.sina.com.cn/7x24/2026-11-28/doc-inkaifyu7132385.shtml"
-        },
-        {
-            title: "美国就业报告公布前，市场对美联储加息的预期依然高涨",
-            summary: "市场预计11月美国非农就业人数将增加9万人，较10月超出预期的16.5万人增幅有所放缓。11月非农就业人数预测：增加9万人。10月非农就业人数：增加16.5万人。",
-            source: "环球市场播报",
-            date: "2026-11-28",
-            tag: "美股",
-            url: "https://finance.sina.com.cn/7x24/2026-11-28/doc-inkaifyt0347209.shtml"
-        },
-        {
-            title: "Adobe Analytics：美国“黑色星期五”在线购物额达131亿美元",
-            summary: " Adobe Analytics的数据显示，在“黑色星期五”当天，美国消费者在线购物总额达到创纪录的131亿美元，较去年增长11.1%，其中电子产品和玩具的消费尤为火爆。",
-            source: "环球市场播报",
-            date: "2026-11-28",
+            date: "2026-11-29",
             tag: "A股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahzsw7216810.shtml"
-        },
-        {
-            title: "巴西将柴油补贴延长一个月",
-            summary: "巴西政府周六宣布，将柴油补贴延长一个月，补贴标准维持在每升2.12雷亚尔（约合0.38美元）不变。 巴西政府指出，国际燃料市场持续存在的限制因素对柴油市场造成了尤为显著...",
-            source: "环球市场播报",
-            date: "2026-11-28",
-            tag: "A股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-11-28/doc-inkahzta4778417.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkakcek6873749.shtml"
         },
     ],
 
@@ -765,7 +765,7 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
 
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                investmentSummary: {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    investmentSummary: {
         date: "2026-11-29",
         marketAssessment: "A股方面：上证指数报3606.49点（+3.73%），深证成指报10814.02点（+7.24%），创业板指报2443.96点（+11.61%）。美股方面：标普500报7,297.49（+1.70%），纳斯达克报24,129.50（+1.05%）。",
         hotSectors: [

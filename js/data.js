@@ -657,82 +657,82 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
     },
 
     /* ========== 市场指数（2026-08-04 A股盘中 + 8.3 美股收盘） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                marketIndices: [
-        { name: "上证指数", code: "SH000001", value: "3664.39", change: "-0.27%", market: "A股", updateTime: "2026-12-01 实时" },
-        { name: "深证成指", code: "SZ399001", value: "11098.50", change: "-0.50%", market: "A股", updateTime: "2026-12-01 实时" },
-        { name: "创业板指", code: "SZ399006", value: "2508.38", change: "-1.33%", market: "A股", updateTime: "2026-12-01 实时" },
-        { name: "沪深300", code: "SH000300", value: "4092.37", change: "-0.53%", market: "A股", updateTime: "2026-12-01 实时" },
-        { name: "科创50", code: "SH000688", value: "1392.83", change: "-2.05%", market: "A股", updateTime: "2026-12-01 实时" },
-        { name: "标普500", code: "SPX", value: "7,344.73", change: "+6.29%", market: "美股", updateTime: "2026-12-01 收盘" },
-        { name: "纳斯达克", code: "IXIC", value: "24,479.21", change: "+8.23%", market: "美股", updateTime: "2026-12-01 收盘" },
-        { name: "道琼斯", code: "DJI", value: "50,823.73", change: "+5.56%", market: "美股", updateTime: "2026-12-01 收盘" },
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    marketIndices: [
+        { name: "上证指数", code: "SH000001", value: "3653.22", change: "-0.58%", market: "A股", updateTime: "2026-12-02 实时" },
+        { name: "深证成指", code: "SZ399001", value: "11001.46", change: "-1.37%", market: "A股", updateTime: "2026-12-02 实时" },
+        { name: "创业板指", code: "SZ399006", value: "2469.09", change: "-2.88%", market: "A股", updateTime: "2026-12-02 实时" },
+        { name: "沪深300", code: "SH000300", value: "4082.27", change: "-0.78%", market: "A股", updateTime: "2026-12-02 实时" },
+        { name: "科创50", code: "SH000688", value: "1371.68", change: "-3.54%", market: "A股", updateTime: "2026-12-02 实时" },
+        { name: "标普500", code: "SPX", value: "7,393.49", change: "+2.16%", market: "美股", updateTime: "2026-12-02 收盘" },
+        { name: "纳斯达克", code: "IXIC", value: "24,692.27", change: "+2.50%", market: "美股", updateTime: "2026-12-02 收盘" },
+        { name: "道琼斯", code: "DJI", value: "50,963.59", change: "+2.76%", market: "美股", updateTime: "2026-12-02 收盘" },
     ],
 
     /* ========== 真实财经资讯（2026-08-04更新，含原文链接） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                marketNews: [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    marketNews: [
         {
-            title: "首钢朗泽早盘涨超13% CCUS迎来政策利好 公司为CCUS行业龙头",
-            summary: "首钢朗泽（02553）盘中涨超16%。截至发稿，股价上涨13.21%，现报15.43港元，成交额2755.93万港元。 消息面上，近日，大湾区绿色低碳产业顶层方案正式落地。",
-            source: "新浪港股",
-            date: "2026-12-01",
-            tag: "港股",
-            url: "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-01/doc-inkaqvsq9793280.shtml"
-        },
-        {
-            title: "苹果指控OpenAI窃取481项商业秘密 并称硬件负责人扮演关键角色",
-            summary: " 苹果公司确认至少有481项商业秘密在其指控的OpenAI挖角过程中被窃取，并称OpenAI硬件负责人在这起涉嫌窃密的行动中发挥了关键作用。",
-            source: "环球市场播报",
-            date: "2026-12-01",
-            tag: "美股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqvsp3010497.shtml"
-        },
-        {
-            title: "花旗预计未来一年马来西亚股市上涨12%，至1800点",
-            summary: " 花旗集团分析师预测，在宏观经济环境利好和“价值提升”推动价格上涨的背景下，马来西亚股市基准指数未来一年将有 12% 的上涨空间。",
+            title: "美国制造业保持扩张势头 新订单和招聘增长提供支撑",
+            summary: "美国制造业11月延续扩张态势，新订单和招聘回升提供支撑。 美国供应管理协会（ISM）周二公布的数据显示，制造业指数微降0.1点至55.4。",
             source: "环球市场播报",
             date: "2026-12-01",
             tag: "A股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqvsk3110451.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkascmy9617018.shtml"
         },
         {
-            title: "雅迪控股早盘涨超4% 3C认证加速行业出清 电摩新品有望补齐短期缺口",
-            summary: "雅迪控股（01585）早盘涨超4%。截至发稿，股价上涨4.30%，现报8.62港元，成交额2.70亿港元。 近日，市场监管总局对15家电动自行车企业进行集中约谈。",
-            source: "新浪港股",
-            date: "2026-12-01",
-            tag: "港股",
-            url: "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-01/doc-inkaqvsk7558642.shtml"
-        },
-        {
-            title: "博雷顿早盘涨超6% 印尼淡水河谷与中国博雷顿科技签署合作协议",
-            summary: "博雷顿（01333）早盘涨超6%。截至发稿，股价上涨6.31%，现报21.90港元，成交额9129.89万港元。 据SMM引述印尼淡水河谷官方消息，11月23日...",
-            source: "新浪港股",
-            date: "2026-12-01",
-            tag: "港股",
-            url: "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-01/doc-inkaqvsp3003760.shtml"
-        },
-        {
-            title: "智谱盘中涨超10% 近日发布GLM-5.4旗舰模型 30亿美元ARR目标有望实现",
-            summary: "智谱（02513）盘中涨超10%。截至发稿，股价上涨6.31%，现报380.80港元，成交额25.90亿港元。 近日，智谱发布新一代旗舰大模型GLM-5.4。",
-            source: "新浪港股",
-            date: "2026-12-01",
-            tag: "港股",
-            url: "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-01/doc-inkaqvsk7555852.shtml"
-        },
-        {
-            title: "华泰期货：美豆延续反弹，菜油领涨油脂",
-            summary: "时间： 2026-12-01 08：24：11 来源：华泰期货 作者： 白旭宇 油脂观点 市场分析 期货方面，昨日收盘棕榈油2701合约8465.00元/吨，环比变化-43元，幅度-0...",
-            source: "市场资讯",
+            title: "美国10月职位空缺数量升至两年多来最高水平",
+            summary: "美国10月职位空缺数量升至两年多来最高水平，表明进入第四季度之际，企业对劳动力的需求增强。 劳工统计局周二公布的数据显示，职位空缺数量升至774万个...",
+            source: "环球市场播报",
             date: "2026-12-01",
             tag: "A股",
-            url: "https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkaqvsp3000663.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkascmu7272136.shtml"
         },
         {
-            title: "花旗上调印度2027财年经济增长预期，预计印度央行本周将提前加息",
-            summary: "花旗将印度2027财年的实际GDP增长预期从7.3%上调至7.7%，此前印度第二季度同比增长7.9%，表现强劲。 花旗称，强劲的增长势头，包括10月份工业生产同比增长13.2%...",
+            title: "美国10月职位空缺数升至773.9万 高于所有预期",
+            summary: "美国劳工统计局数据显示，10月职位空缺数增加21.4万个，至773.9万个，高于预估的743.2万个。 36位经济学家的预测区间为720万至772.5万个。",
+            source: "环球市场播报",
+            date: "2026-12-01",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkascmx2831798.shtml"
+        },
+        {
+            title: "美国人口今年料出现历史上首次下降 移民净流出成主因",
+            summary: "受美国总统唐纳德·特朗普移民政策影响，美国人口今年可能出现历史上首次萎缩，比此前预期的时间提前数十年。 美国企业研究所（AEI）和布鲁金斯学会最新的一项研究显示...",
+            source: "环球市场播报",
+            date: "2026-12-01",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkascmu7268973.shtml"
+        },
+        {
+            title: "特朗普与以色列正直党领导人艾森科特通话 讨论伊朗、哈马斯及扩大《亚伯拉罕协议》",
+            summary: "美国总统特朗普周一首次与以色列总理内塔尼亚胡的政治对手加迪·艾森科特通话。 艾森科特感谢特朗普对以色列的支持，并表示期待与他合作“加强两国之间的战略伙伴关系”。",
             source: "环球市场播报",
             date: "2026-12-01",
             tag: "宏观",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqvsq9776008.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkascmu7268088.shtml"
+        },
+        {
+            title: "美国11月份制造业采购经理指数报53.8 初步数据为54.5",
+            summary: "S&amp;P Global发布11月份美国制造业采购经理指数。 指数从10月份的54.9下降至53.8； 上年同月52.2。 高于50表示扩张； 低于50表示萎缩。",
+            source: "环球市场播报",
+            date: "2026-12-01",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxea9728873.shtml"
+        },
+        {
+            title: "开盘：12月交易开门红，AI板块带动美股走高",
+            summary: "周二美股上涨，在经历震荡不休的11月之后，交易资金重新回流AI相关标的。 标普500指数上涨0.4%，纳斯达克综合指数上涨0.3%，道琼斯工业平均指数上涨100点，涨幅0.2%。",
+            source: "环球市场播报",
+            date: "2026-12-01",
+            tag: "美股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcz2944996.shtml"
+        },
+        {
+            title: "马斯克之弟：特斯拉与SpaceX若合并 AI赛道胜算更高",
+            summary: " 金博尔・马斯克称，特斯拉与SpaceX若合并为一家主体，在AI竞赛中取胜的概率高于两家独立运营。这是来自特斯拉董事会内部、对合并事宜迄今为止最明确的支持表态之一。",
+            source: "环球市场播报",
+            date: "2026-12-01",
+            tag: "美股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcw7387066.shtml"
         },
     ],
 
@@ -765,21 +765,21 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
 
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                investmentSummary: {
-        date: "2026-12-01",
-        marketAssessment: "A股方面：上证指数报3664.39点（-0.27%），深证成指报11098.50点（-0.50%），创业板指报2508.38点（-1.33%）。美股方面：标普500报7,344.73（+6.29%），纳斯达克报24,479.21（+8.23%）。",
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    investmentSummary: {
+        date: "2026-12-02",
+        marketAssessment: "A股方面：上证指数报3653.22点（-0.58%），深证成指报11001.46点（-1.37%），创业板指报2469.09点（-2.88%）。美股方面：标普500报7,393.49（+2.16%），纳斯达克报24,692.27（+2.50%）。",
         hotSectors: [
+            { name: "稀土", reason: "板块涨幅+10.00%", strength: "强" },
+            { name: "磁性材料", reason: "板块涨幅+8.78%", strength: "强" },
             { name: "教育运营及其他", reason: "板块涨幅+7.77%", strength: "强" },
-            { name: "涂料", reason: "板块涨幅+5.52%", strength: "强" },
-            { name: "纺织鞋类制造", reason: "板块涨幅+5.29%", strength: "强" },
-            { name: "医美耗材", reason: "板块涨幅+4.06%", strength: "强" },
+            { name: "钨", reason: "板块涨幅+6.17%", strength: "强" },
         ],
         weakSectors: [
-            { name: "其他数字媒体", reason: "板块跌幅-4.40%", strength: "弱" },
-            { name: "水产养殖", reason: "板块跌幅-4.37%", strength: "弱" },
+            { name: "视频媒体", reason: "板块跌幅-8.07%", strength: "弱" },
+            { name: "其他数字媒体", reason: "板块跌幅-7.65%", strength: "弱" },
         ],
         longTermStrategy: "市场回调中，长线关注业绩确定性强、估值合理的龙头标的。半年报披露期重点筛选有业绩兑现的个股，远离纯概念炒作。建议哑铃型配置：一手AI业绩龙头，一手高股息防御。",
-        shortTermStrategy: "超短线关注教育运营及其他、涂料、纺织鞋类制造等板块的延续性，顺势操作，严格止损。",
+        shortTermStrategy: "超短线关注稀土、磁性材料、教育运营及其他等板块的延续性，顺势操作，严格止损。",
         positionAdvice: "激进型6-7成（聚焦今日强势板块），稳健型4-5成（业绩龙头+红利），保守型2-3成（仅核心资产）",
         riskWarning: "以上内容仅整合公开市场数据，不构成投资建议。股市有风险，投资需谨慎。个股推荐来源为公开信息整合，不代表任何投资建议。",
         sources: [

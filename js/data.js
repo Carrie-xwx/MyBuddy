@@ -657,82 +657,82 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
     },
 
     /* ========== 市场指数（2026-08-04 A股盘中 + 8.3 美股收盘） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            marketIndices: [
-        { name: "上证指数", code: "SH000001", value: "3633.55", change: "+0.03%", market: "A股", updateTime: "2026-12-15 实时" },
-        { name: "深证成指", code: "SZ399001", value: "10761.25", change: "+0.12%", market: "A股", updateTime: "2026-12-15 实时" },
-        { name: "创业板指", code: "SZ399006", value: "2324.78", change: "+0.09%", market: "A股", updateTime: "2026-12-15 实时" },
-        { name: "沪深300", code: "SH000300", value: "3994.04", change: "-0.11%", market: "A股", updateTime: "2026-12-15 实时" },
-        { name: "科创50", code: "SH000688", value: "1345.22", change: "+0.91%", market: "A股", updateTime: "2026-12-15 实时" },
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                marketIndices: [
+        { name: "上证指数", code: "SH000001", value: "3627.56", change: "-0.14%", market: "A股", updateTime: "2026-12-15 实时" },
+        { name: "深证成指", code: "SZ399001", value: "10771.87", change: "+0.21%", market: "A股", updateTime: "2026-12-15 实时" },
+        { name: "创业板指", code: "SZ399006", value: "2329.16", change: "+0.28%", market: "A股", updateTime: "2026-12-15 实时" },
+        { name: "沪深300", code: "SH000300", value: "3991.33", change: "-0.17%", market: "A股", updateTime: "2026-12-15 实时" },
+        { name: "科创50", code: "SH000688", value: "1343.80", change: "+0.80%", market: "A股", updateTime: "2026-12-15 实时" },
         { name: "标普500", code: "SPX", value: "6,984.58", change: "-3.29%", market: "美股", updateTime: "2026-12-15 收盘" },
         { name: "纳斯达克", code: "IXIC", value: "23,308.75", change: "-2.17%", market: "美股", updateTime: "2026-12-15 收盘" },
         { name: "道琼斯", code: "DJI", value: "48,499.55", change: "-3.81%", market: "美股", updateTime: "2026-12-15 收盘" },
     ],
 
     /* ========== 真实财经资讯（2026-08-04更新，含原文链接） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            marketNews: [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                marketNews: [
         {
-            title: "韩国央行预计通胀率将在较长时间内维持在目标以上",
-            summary: " 韩国央行周二表示，受中东地区持续紧张局势以及稳健的经济状况影响，在成本和需求双重因素的推动下，预计消费价格在未来一段时间内仍将保持在通胀目标之上。",
-            source: "环球市场播报",
+            title: "600620宣布：已清仓600606",
+            summary: "天宸股份已清仓绿地控股全部股份。 天宸股份（600620）12月15日晚公告，2026年7月9日至12月14日期间，公司通过集中竞价交易系统累计出售绿地控股股份1.11亿股...",
+            source: "",
             date: "2026-12-15",
-            tag: "宏观",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeevtp4398479.shtml"
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/zqgd/2026-12-15/doc-inkefhip9644188.shtml"
         },
         {
-            title: "前高盛合伙人旗下对冲基金据悉二度失去金主 计划年底关闭",
-            summary: " 知情人士透露，前高盛集团合伙人Jamie Goodman旗下对冲基金公司第二度失去主要出资方；市场对AI的疑虑日益加深，引发金融市场动荡。",
+            title: "新一轮快餐大战：麦当劳对阵自家加盟商",
+            summary: "总部高管要求每家门店投入数十万美金升级餐品、饮品设备，留给本地经营者的利润空间被大幅压缩芝加哥一家麦当劳门店，供应品牌新推出的手工裹粉鸡肉套餐。",
             source: "环球市场播报",
             date: "2026-12-15",
             tag: "A股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeevts7445444.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefhin7399968.shtml"
         },
         {
-            title: "韩国央行警告抗通胀行动迟缓或推高经济成本",
-            summary: " 韩国央行警告称，随着半导体行业的繁荣可能使中东战争引发的通胀压力持续更长时间，若迟迟不采取行动应对通胀风险，恢复物价稳定的成本可能更高。",
-            source: "环球市场播报",
+            title: "上海贝岭13天大涨47%之后，这只5连板牛股已经在接力！",
+            summary: "来源：证券市场周刊杂志市场号 文 |水岸 12月15日的市场，“不上不下”，但更进一步来观察，却可以发现多个“方向鲜明”的特征，一边是以低位连板或涨停的方式走成短期黑马...",
+            source: "市场资讯",
             date: "2026-12-15",
-            tag: "宏观",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeevts7444926.shtml"
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/s/2026-12-15/doc-inkefhin7407293.shtml"
         },
         {
-            title: "德银：图达通维持“买入”评级 目标价4港元",
-            summary: "德意志银行分析师Bin Wang领导的团队在近日发布的图达通战略合作点评中，维持图达通（02665）“买入”评级及4港元目标价。以研报封面采用的12月11日股价1.10港元计算...",
-            source: "新浪港股",
-            date: "2026-12-15",
-            tag: "港股",
-            url: "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-15/doc-inkeevtp4393926.shtml"
-        },
-        {
-            title: "中金：和黄医药维持“跑赢行业”评级 目标价28港元",
-            summary: "中金公司发布研报称，维持和黄医药（00013）2026年/2027年归母净利润预测7，806万美元/6，627万美元不变。维持“跑赢行业”评级，基于DCF模型，维持目标价28港元不变...",
-            source: "新浪港股",
-            date: "2026-12-15",
-            tag: "港股",
-            url: "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-15/doc-inkeevtp4393886.shtml"
-        },
-        {
-            title: "开源证券：MINIMAX-W维持“买入”评级 重返国内编程与复杂Agent第一梯队",
-            summary: "开源证券发布研报称，MINIMAX-W（00100）发布M4与高速版模型M4 Highspeed，总参数2.74万亿（2.74T）、单token激活660亿（66M）参数、1M上下文、原生多模态，适配国产算力...",
-            source: "新浪港股",
-            date: "2026-12-15",
-            tag: "港股",
-            url: "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-15/doc-inkeevtr2101178.shtml"
-        },
-        {
-            title: "道富银行正探索与瑞银集团部分业务成立合资企业",
-            summary: "据媒体援引知情人士的消息报道，道富银行（State Street）正与顾问合作，探讨收购瑞银集团（UBS）部分业务的潜在交易。道富银行正在探索向瑞银集团提出潜在的合作方案...",
+            title: "戴夫巴斯特第三季度亏损扩大，同店销售额下滑",
+            summary: "公司录得 5730 万美元亏损，每股亏损 1.64 美元第三季度同店销售额下滑 2.9%，分析师此前预期下滑 1.7%。内容速览：娱乐连锁企业 Dave &amp; Buster’s 公布三季报...",
             source: "环球市场播报",
             date: "2026-12-15",
             tag: "A股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeevts7442827.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefhim2110926.shtml"
         },
         {
-            title: "“木头姐”本月三次减持英伟达股票，累计抛售约1170万美元",
-            summary: "凯茜·伍德旗下方舟投资管理公司（Ark Invest）周一出售了价值约530万美元的英伟达股票。 该公司通过其“方舟创新ETF”（ARKK）出售了42518股英伟达股票。",
+            title: "伊朗战争造成美军装备损失后，通用原子重启“死神”无人机生产线",
+            summary: "这家防务科技企业计划投入 6 亿美元，押注五角大楼将下达新订单2025 年，波多黎各阿瓜迪亚拉斐尔・埃尔南德斯机场的一架 MQ‑9 “死神” 无人机。",
             source: "环球市场播报",
             date: "2026-12-15",
-            tag: "美股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeevtr2097849.shtml"
+            tag: "宏观",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefhin7393169.shtml"
+        },
+        {
+            title: "万斯呼吁向员工分配更多股票，为何引发企业高管与投资者分歧",
+            summary: "副总统提出将员工持股作为分享美国财富增长的路径，但该方案会稀释现有投资者股权美国副总统 J・D・万斯于周六在迈阿密向企业高管发表讲话。",
+            source: "环球市场播报",
+            date: "2026-12-15",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefhin7390350.shtml"
+        },
+        {
+            title: "光大期货1215热点追踪：印标来了，尿素能否延续涨势？",
+            summary: "光大期货1215热点追踪：印标来了，尿素能否延续涨势？",
+            source: "市场资讯",
+            date: "2026-12-15",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/money/future/fmnews/2026-12-15/doc-inkefhip9627708.shtml"
+        },
+        {
+            title: "高盛斩获1.34亿美元并购服务费，创下新纪录",
+            summary: "该行担任 Insmed 以 410 亿美元出售给赛诺菲的卖方顾问，有望拿下单一银行已披露的最高并购交易服务费高盛纽约总部大楼。内容速览：高盛为药企 Insmed 提供出售顾问服务...",
+            source: "环球市场播报",
+            date: "2026-12-15",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefhii4386353.shtml"
         },
     ],
 
@@ -765,21 +765,21 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
 
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            investmentSummary: {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                investmentSummary: {
         date: "2026-12-15",
-        marketAssessment: "A股方面：上证指数报3633.55点（+0.03%），深证成指报10761.25点（+0.12%），创业板指报2324.78点（+0.09%）。美股方面：标普500报6,984.58（-3.29%），纳斯达克报23,308.75（-2.17%）。",
+        marketAssessment: "A股方面：上证指数报3627.56点（-0.14%），深证成指报10771.87点（+0.21%），创业板指报2329.16点（+0.28%）。美股方面：标普500报6,984.58（-3.29%），纳斯达克报23,308.75（-2.17%）。",
         hotSectors: [
-            { name: "锂电专用设备", reason: "板块涨幅+3.83%", strength: "强" },
-            { name: "电机Ⅲ", reason: "板块涨幅+3.68%", strength: "强" },
-            { name: "电机Ⅱ", reason: "板块涨幅+3.68%", strength: "强" },
-            { name: "空调", reason: "板块涨幅+3.60%", strength: "强" },
+            { name: "半导体设备", reason: "板块涨幅+3.87%", strength: "强" },
+            { name: "锂电专用设备", reason: "板块涨幅+3.62%", strength: "强" },
+            { name: "空调", reason: "板块涨幅+3.53%", strength: "强" },
+            { name: "电机Ⅲ", reason: "板块涨幅+3.42%", strength: "强" },
         ],
         weakSectors: [
-            { name: "水产养殖", reason: "板块跌幅-7.03%", strength: "弱" },
-            { name: "渔业", reason: "板块跌幅-5.32%", strength: "弱" },
+            { name: "人工景区", reason: "板块跌幅-4.63%", strength: "弱" },
+            { name: "水产养殖", reason: "板块跌幅-4.54%", strength: "弱" },
         ],
-        longTermStrategy: "市场企稳回升，长线布局业绩拐点标的。半年报披露期关注超预期个股，重点配置AI产业链业绩龙头和受益于政策支持的方向。",
-        shortTermStrategy: "超短线关注锂电专用设备、电机Ⅲ、电机Ⅱ等板块的延续性，顺势操作，严格止损。",
+        longTermStrategy: "市场回调中，长线关注业绩确定性强、估值合理的龙头标的。半年报披露期重点筛选有业绩兑现的个股，远离纯概念炒作。建议哑铃型配置：一手AI业绩龙头，一手高股息防御。",
+        shortTermStrategy: "超短线关注半导体设备、锂电专用设备、空调等板块的延续性，顺势操作，严格止损。",
         positionAdvice: "激进型6-7成（聚焦今日强势板块），稳健型4-5成（业绩龙头+红利），保守型2-3成（仅核心资产）",
         riskWarning: "以上内容仅整合公开市场数据，不构成投资建议。股市有风险，投资需谨慎。个股推荐来源为公开信息整合，不代表任何投资建议。",
         sources: [

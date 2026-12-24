@@ -657,82 +657,82 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
     },
 
     /* ========== 市场指数（2026-08-04 A股盘中 + 8.3 美股收盘） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        marketIndices: [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            marketIndices: [
         { name: "上证指数", code: "SH000001", value: "3583.72", change: "+0.14%", market: "A股", updateTime: "2026-12-24 实时" },
         { name: "深证成指", code: "SZ399001", value: "10478.06", change: "+0.39%", market: "A股", updateTime: "2026-12-24 实时" },
         { name: "创业板指", code: "SZ399006", value: "2238.04", change: "+0.48%", market: "A股", updateTime: "2026-12-24 实时" },
         { name: "沪深300", code: "SH000300", value: "3929.50", change: "+0.00%", market: "A股", updateTime: "2026-12-24 实时" },
         { name: "科创50", code: "SH000688", value: "1263.06", change: "+1.35%", market: "A股", updateTime: "2026-12-24 实时" },
-        { name: "标普500", code: "SPX", value: "7,378.44", change: "+5.80%", market: "美股", updateTime: "2026-12-24 收盘" },
-        { name: "纳斯达克", code: "IXIC", value: "25,028.96", change: "+6.74%", market: "美股", updateTime: "2026-12-24 收盘" },
-        { name: "道琼斯", code: "DJI", value: "50,106.46", change: "+4.57%", market: "美股", updateTime: "2026-12-24 收盘" },
+        { name: "标普500", code: "SPX", value: "7,433.15", change: "+3.29%", market: "美股", updateTime: "2026-12-24 收盘" },
+        { name: "纳斯达克", code: "IXIC", value: "25,229.26", change: "+3.31%", market: "美股", updateTime: "2026-12-24 收盘" },
+        { name: "道琼斯", code: "DJI", value: "50,520.11", change: "+3.16%", market: "美股", updateTime: "2026-12-24 收盘" },
     ],
 
     /* ========== 真实财经资讯（2026-08-04更新，含原文链接） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        marketNews: [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            marketNews: [
         {
-            title: "苹果股价走强对AI设备意味着什么",
-            summary: " 有一个问题：今年有多少人会把 Meta 推出的小型 AI 设备 Muse Charm 当作圣诞礼物购买？从社交媒体对这款设备的反应来看，人数恐怕不多。它被称为 “毫无意义地花哨”。",
+            title: "美国东北部遭遇罕见暖风暴 暴雨及强风扰乱圣诞假期出行",
+            summary: " 一场伴随异常暖空气的强风暴正席卷美国东北部，降雨和强风扰乱圣诞假期出行，飞往纽约市周边两座机场的相关航班暂缓起飞。",
+            source: "环球市场播报",
+            date: "2026-12-24",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazn1206697.shtml"
+        },
+        {
+            title: "美国国防部发布2026年网络战略摘要",
+            summary: "美国国防部发布2026年网络战略摘要。 美国国防部表示，人工智能（AI）和前沿模型的快速发展正在加快网络威胁出现的速度，并扩大其规模。",
+            source: "环球市场播报",
+            date: "2026-12-24",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazu7384914.shtml"
+        },
+        {
+            title: "巴菲特在比亚迪上估算获利 70 亿美元，如今迈克尔・伯里也买入",
+            summary: "沃伦・巴菲特的伯克希尔把一笔 2.3 亿美元的比亚迪投资变成约 70 亿美元收益。 沃伦・巴菲特的伯克希尔・哈撒韦在 2025 年出售比亚迪股份之前...",
+            source: "环球市场播报",
+            date: "2026-12-24",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazu7374761.shtml"
+        },
+        {
+            title: "黄仁勋失去市值王冠，苹果的“无聊生意”持续印钞",
+            summary: "作者：布赖恩・索齐， 苹果今年让 “无聊” 重新变得有吸引力。 据 Wolf Financial 统计，在过去 15 年中，苹果有 13 年成为全球市值最高的企业。",
             source: "环球市场播报",
             date: "2026-12-24",
             tag: "美股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwuc6920967.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhcac7494288.shtml"
         },
         {
-            title: "OpenAI谋求上市，巨额算力账单可能迫使其加速",
-            summary: "核心摘要 OpenAI 面临数十亿美元的算力合同付款压力。 收入增长放缓、现金消耗巨大，增加了上市融资的紧迫性。 投资者对不断膨胀的支出和融资条款表现出犹豫。",
+            title: "Anthropic延续反弹 创下盘中纪录新高",
+            summary: "Anthropic周四创下盘中纪录新高，收复本周早些时候的失地。 该股一度上涨4.7%，本周累计涨跌幅由负转正。 截至周二的两个交易日，该股累计下跌11%。",
             source: "环球市场播报",
             date: "2026-12-24",
-            tag: "行业",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwuf7500350.shtml"
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazu7366127.shtml"
         },
         {
-            title: "苹果股价走强，对AI硬件意味着什么？",
-            summary: "不妨思考一个问题：今年有多少人会把Meta的小型AI设备Muse Charm当作圣诞礼物？从社交媒体反馈来看，这款产品在Reddit上被一篇标题形容为“完全鸡肋”，买账的人并不多。",
+            title: "塔斯克要求英伟达CEO黄仁勋下台，穆罕默德・埃里安则建议他停止发声",
+            summary: "尽管黄仁勋本周开始了道歉之旅，但他仍受到猛烈批评。 这位身陷争议的英伟达 CEO 多年来一直被视为房间里最聪明的人。投资者曾认真聆听他的每一句话...",
             source: "环球市场播报",
             date: "2026-12-24",
             tag: "美股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtq1167516.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhcac7492421.shtml"
         },
         {
-            title: "永诚保险，被意健险“将了一军”！",
-            summary: "来源 | 独角金融 作者 |郑理 三个月，两张罚单，从总公司、总裁，罚到了一线员工身上。 12月22日，上海金融监管局行政惩罚决定书显示...",
-            source: "市场资讯",
-            date: "2026-12-24",
-            tag: "A股",
-            url: "https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkffsni7611059.shtml"
-        },
-        {
-            title: "欧洲央行决策层将仅剩一名女性 即将卸任的执委Schnabel直言这是耻辱",
-            summary: "据报道，即将卸任的欧洲央行执行理事会成员Isabel Schnabel对该机构女性成员占比进一步下降表示强烈不满。 “管理委员会27名成员中只有一名女性，这是一种耻辱...",
+            title: "散户投资者持续抄底英伟达，专业投资者转向美光",
+            summary: "散户投资者仍把持有英伟达视为近乎信仰的事情。 他们持续买入，在社交媒体上维护黄仁勋，还继续集中涌入少数科技股，似乎坚信人工智能是唯一值得参与的赛道...",
             source: "环球市场播报",
             date: "2026-12-24",
-            tag: "宏观",
-            url: "https://finance.sina.com.cn/world/2026-12-24/doc-inkffsmy7453133.shtml"
+            tag: "美股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazn1184332.shtml"
         },
         {
-            title: "OpenAI计划上市 900亿美元算力账单或将倒逼其行动",
-            summary: "今年早些时候，OpenAI提出一项宏伟规划：到2030年投入7500亿美元用于算力，支撑其AI模型训练与运行。当时公司预期收入将快速增长，足以覆盖不断攀升的成本。",
+            title: "英特尔CEO陈立武与儿子设立风投基金 押注多家半导体初创公司",
+            summary: "英特尔首席执行官陈立武正搭建新的风险投资机构，拓展自己的投资版图，这次他和儿子一同参与。 据报道，这支新基金名为Salience Capital，由陈立武...",
             source: "环球市场播报",
             date: "2026-12-24",
             tag: "行业",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1272880.shtml"
-        },
-        {
-            title: "利好！301322，实控人提议回购股份并全部注销",
-            summary: "绿通科技或再度推出注销式回购。 12月24日晚间，绿通科技（301322）发布公告称，公司控股股东、实际控制人、董事长张志江提议公司以集中竞价交易方式回购公司A股股份...",
-            source: "",
-            date: "2026-12-24",
-            tag: "A股",
-            url: "https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkffsms1263708.shtml"
-        },
-        {
-            title: "《大空头》伯里押注英国房地产市场",
-            summary: "因在2008年金融危机前做空美国楼市一战成名的投资人迈克尔·伯里，如今押注英国住宅建造板块将迎来复苏。 伯里在其 Substack 专栏“Cassandra Unchained”发文称...",
-            source: "环球市场播报",
-            date: "2026-12-24",
-            tag: "A股",
-            url: "https://finance.sina.com.cn/world/2026-12-24/doc-inkffsni7592481.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazz6900624.shtml"
         },
     ],
 
@@ -765,21 +765,17 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
 
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        investmentSummary: {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            investmentSummary: {
         date: "2026-12-24",
-        marketAssessment: "A股方面：上证指数报3583.72点（+0.14%），深证成指报10478.06点（+0.39%），创业板指报2238.04点（+0.48%）。美股方面：标普500报7,378.44（+5.80%），纳斯达克报25,028.96（+6.74%）。",
+        marketAssessment: "A股方面：上证指数报3583.72点（+0.14%），深证成指报10478.06点（+0.39%），创业板指报2238.04点（+0.48%）。美股方面：标普500报7,433.15（+3.29%），纳斯达克报25,229.26（+3.31%）。",
         hotSectors: [
-            { name: "视频媒体", reason: "板块涨幅+5.72%", strength: "强" },
-            { name: "机床工具", reason: "板块涨幅+4.80%", strength: "强" },
-            { name: "机器人", reason: "板块涨幅+4.73%", strength: "强" },
-            { name: "医疗研发外包", reason: "板块涨幅+3.51%", strength: "强" },
+
         ],
         weakSectors: [
-            { name: "餐饮", reason: "板块跌幅-6.14%", strength: "弱" },
-            { name: "钨", reason: "板块跌幅-5.50%", strength: "弱" },
+
         ],
         longTermStrategy: "市场企稳回升，长线布局业绩拐点标的。半年报披露期关注超预期个股，重点配置AI产业链业绩龙头和受益于政策支持的方向。",
-        shortTermStrategy: "超短线关注视频媒体、机床工具、机器人等板块的延续性，顺势操作，严格止损。",
+        shortTermStrategy: "超短线关注今日热门板块的持续性和扩散方向，顺势而为，注意控制仓位和止损。",
         positionAdvice: "激进型6-7成（聚焦今日强势板块），稳健型4-5成（业绩龙头+红利），保守型2-3成（仅核心资产）",
         riskWarning: "以上内容仅整合公开市场数据，不构成投资建议。股市有风险，投资需谨慎。个股推荐来源为公开信息整合，不代表任何投资建议。",
         sources: [

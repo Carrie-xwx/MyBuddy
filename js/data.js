@@ -657,7 +657,7 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
     },
 
     /* ========== 市场指数（2026-08-04 A股盘中 + 8.3 美股收盘） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        marketIndices: [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            marketIndices: [
         { name: "上证指数", code: "SH000001", value: "3557.74", change: "-0.72%", market: "A股", updateTime: "2026-12-25 实时" },
         { name: "深证成指", code: "SZ399001", value: "10310.05", change: "-1.60%", market: "A股", updateTime: "2026-12-25 实时" },
         { name: "创业板指", code: "SZ399006", value: "2189.33", change: "-2.18%", market: "A股", updateTime: "2026-12-25 实时" },
@@ -669,70 +669,70 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
     ],
 
     /* ========== 真实财经资讯（2026-08-04更新，含原文链接） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        marketNews: [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            marketNews: [
         {
-            title: "普京下令2027年征召28.6万名义务兵 较今年增加10%",
-            summary: "据报道，根据俄罗斯总统普京签署的一项法令，俄罗斯计划明年征召28.6万名18至30岁的男性入伍。 注：2026年法令设定的目标为26.1万人 注：普京于12月早些时候签署法令...",
+            title: "Coinbase因存款处理程序漏洞遭利用，损失超过8000万美元",
+            summary: "攻击者利用Coinbase存款处理系统中的漏洞，窃取了估计价值8000万美元的公司自有资金。 加密货币交易所Coinbase Global（COIN）遭遇了一起涉及8000万美元的漏洞攻击。",
             source: "环球市场播报",
             date: "2026-12-25",
             tag: "A股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfiztc6482488.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfknhz6913243.shtml"
         },
         {
-            title: "四部门：持续完善资本市场稳市机制，加力发挥“国家队”稳市作用",
-            summary: "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流 人民财讯12月25日电，近日，中国证监会主席吴清带队分别赴中国人民银行...",
-            source: "证券时报",
+            title: "伊朗革命卫队：若遭袭将打击美国人工智能中心 军舰是潜在打击目标",
+            summary: " 据伊朗媒体报道，伊朗伊斯兰革命卫队发言人警告，若再次遭遇军事侵略，伊朗将打击敌方人工智能中心，作为德黑兰反制手段的一部分，这些设施将被夷为平地。",
+            source: "环球市场播报",
+            date: "2026-12-25",
+            tag: "宏观",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfknhx6328697.shtml"
+        },
+        {
+            title: "报道：伊朗寻求摆脱对原油出口的依赖",
+            summary: " 据伊朗半官方媒体塔斯尼姆通讯社报道，伊朗伊斯兰革命卫队发言人Hossein Mohebbi表示，伊朗正努力摆脱对原油出口的依赖，转而加强国内加工业。",
+            source: "环球市场播报",
+            date: "2026-12-25",
+            tag: "宏观",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyu7044045.shtml"
+        },
+        {
+            title: "华尔街投行：黄金在年末暴跌后，2027年有望回升",
+            summary: "英国媒体对华尔街分析师的调查显示，在黄金遭遇 13 年来最大年度抛售之后，金价预计将于 2027 年反弹。 今年以来，黄金价格已下跌 15%，至每盎司 3630 美元。",
+            source: "环球市场播报",
             date: "2026-12-25",
             tag: "A股",
-            url: "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfizsq0876666.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyu7043934.shtml"
         },
         {
-            title: "530万元罚单突袭，两名高管辞任！万辰港股上市之路再蒙阴影",
-            summary: "来源：国际金融报 量贩零食品牌“好想来”的母公司，在接到百万罚单后，两位高管当即自请辞任。 12月24日晚间，万辰集团（300972.SZ）接连披露监管处罚事先告知与人事变动公...",
-            source: "市场资讯",
-            date: "2026-12-25",
-            tag: "港股",
-            url: "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsq0876758.shtml"
-        },
-        {
-            title: "600584，通报子公司厂房失火情况",
-            summary: "12月25日晚间，长电科技（600584）公告称，2026年12月24日18时50分许，公司位于江阴城东厂区的全资子公司江阴长电先进封装有限公司B2厂房屋顶发生火情...",
-            source: "上海证券报",
+            title: "商务部：美相关立法若实施，必将引发国际产供链的巨大震荡和混乱",
+            summary: "#商务部回应美拟签署出口管制法案#【商务部：美相关立法若实施，必将引发国际产供链的巨大震荡和混乱】据澎湃新闻报道，商务部新闻发言人就美拟签署《2026年出口管制现代化...",
+            source: "21世纪经济报道",
             date: "2026-12-25",
             tag: "A股",
-            url: "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsq0869147.shtml"
+            url: "https://finance.sina.com.cn/stock/wbstock/2026-12-25/doc-inkfkfyz6453720.shtml"
         },
         {
-            title: "亚马逊正洽谈接入Meta与OpenAI的AI智能代理",
-            summary: " 本月，亚马逊一改长期抵制智能代理（AI agents）的立场，首次允许自主机器人接入其平台，试探性拥抱这项可能冲击其高利润广告业务的技术。",
+            title: "OpenAI CEO呼吁美国实施全面AI监管 称AI某些维度比人类更聪明",
+            summary: " OpenAI首席执行官萨姆·奥尔特曼持续呼吁美国联邦政府对人工智能行业实施更全面的监管。他在社交平台发文称，这项技术如今已经在部分关键领域超越人类。",
             source: "环球市场播报",
             date: "2026-12-25",
             tag: "行业",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfizsw7042914.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyn0858855.shtml"
         },
         {
-            title: "603458，第一大股东被留置",
-            summary: " 12月25日晚间，勘设股份（603458）发布公告称，公司于近日收到《立案通知书》和《留置通知书》，公司第一大股东张林被相关监察委员会立案调查并实施留置措施。",
-            source: "上海证券报",
+            title: "伊朗革命卫队发言人：伊朗旨在摆脱对原油出口的依赖 目前经济占比已不足10%",
+            summary: "伊朗伊斯兰革命卫队发言人侯赛因·穆赫比表示，伊朗旨在摆脱对原油出口的依赖，转而加强国内加工产业。 据半官方的塔斯尼姆通讯社报道，穆赫比称...",
+            source: "环球市场播报",
             date: "2026-12-25",
-            tag: "A股",
-            url: "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsw7042899.shtml"
+            tag: "宏观",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfzc7016071.shtml"
         },
         {
-            title: "603213，主动终止上市，已获受理！",
-            summary: "历经一年多，镇洋发展的换股合并进程再迎来实质性进展。 12月25日晚间，镇洋发展（603213）公告，公司当日收到上交所出具的通知，上交所决定受理公司关于股票主动终止上市...",
-            source: "",
+            title: "伊朗外长：美国军事存在为基础的波斯湾安全架构已被证明无效",
+            summary: "伊朗外长阿拉格齐表示，以美国军事存在为基础的波斯湾安全架构已被证明无效，并导致更多威胁出现。 阿拉格齐在塔什干举行的新闻发布会上说...",
+            source: "环球市场播报",
             date: "2026-12-25",
-            tag: "A股",
-            url: "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsw7032309.shtml"
-        },
-        {
-            title: "贷款资金用途管控不善  五矿集团财务被罚35万  负责人遭警告",
-            summary: "（来源：财菁在线）12月25日，根据国家金融监督管理总局北京监管局发布的公告，五矿集团财务有限责任公司因贷款资金用途管控不到位被罚款35万元，相关负责人李魁遭警告。",
-            source: "",
-            date: "2026-12-25",
-            tag: "A股",
-            url: "https://finance.sina.com.cn/china/2026-12-25/doc-inkfiztf7038926.shtml"
+            tag: "宏观",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfzc7015922.shtml"
         },
     ],
 
@@ -765,7 +765,7 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
 
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        investmentSummary: {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            investmentSummary: {
         date: "2026-12-25",
         marketAssessment: "A股方面：上证指数报3557.74点（-0.72%），深证成指报10310.05点（-1.60%），创业板指报2189.33点（-2.18%）。美股方面：标普500报7,430.93（+3.26%），纳斯达克报25,187.15（+3.14%）。",
         hotSectors: [

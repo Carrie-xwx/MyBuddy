@@ -657,82 +657,82 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
     },
 
     /* ========== 市场指数（2026-08-04 A股盘中 + 8.3 美股收盘） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                marketIndices: [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    marketIndices: [
         { name: "上证指数", code: "SH000001", value: "3610.97", change: "+0.76%", market: "A股", updateTime: "2027-01-01 实时" },
         { name: "深证成指", code: "SZ399001", value: "10497.77", change: "+1.68%", market: "A股", updateTime: "2027-01-01 实时" },
         { name: "创业板指", code: "SZ399006", value: "2227.20", change: "+1.45%", market: "A股", updateTime: "2027-01-01 实时" },
         { name: "沪深300", code: "SH000300", value: "3985.80", change: "+0.89%", market: "A股", updateTime: "2027-01-01 实时" },
         { name: "科创50", code: "SH000688", value: "1238.45", change: "+1.69%", market: "A股", updateTime: "2027-01-01 实时" },
-        { name: "标普500", code: "SPX", value: "7,252.06", change: "-1.71%", market: "美股", updateTime: "2027-01-01 收盘" },
-        { name: "纳斯达克", code: "IXIC", value: "24,438.27", change: "-2.36%", market: "美股", updateTime: "2027-01-01 收盘" },
-        { name: "道琼斯", code: "DJI", value: "49,444.10", change: "-1.32%", market: "美股", updateTime: "2027-01-01 收盘" },
+        { name: "标普500", code: "SPX", value: "7,265.61", change: "-1.53%", market: "美股", updateTime: "2027-01-01 收盘" },
+        { name: "纳斯达克", code: "IXIC", value: "24,493.17", change: "-2.14%", market: "美股", updateTime: "2027-01-01 收盘" },
+        { name: "道琼斯", code: "DJI", value: "49,520.78", change: "-1.17%", market: "美股", updateTime: "2027-01-01 收盘" },
     ],
 
     /* ========== 真实财经资讯（2026-08-04更新，含原文链接） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                marketNews: [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    marketNews: [
         {
-            title: "美国债市：国债随油价飙升而重挫 2年期收益率创2024年以来新高",
-            summary: "美国国债在2026年最后一个交易日大幅下跌，因为美国可能打击伊朗推动油价飙升。各期限国债收益率均上涨至少10个基点，其中2年期国债收益率一度上涨14个基点至4.99%...",
+            title: "莫德纳赢得关键专利诉讼，有望免除13亿美元赔偿，美银维持中性评级",
+            summary: "美银证券于12月30日重申对莫德纳（Moderna）的中性评级，维持254美元的目标价。此前，美国联邦巡回上诉法院就莫德纳与Arbutus Biopharma及Genevant...",
             source: "环球市场播报",
             date: "2027-01-01",
             tag: "A股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnq8658646.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4230510.shtml"
         },
         {
-            title: "美国联邦航空管理局达成协议，拟入股人工智能技术承包商",
-            summary: "根据协议，美国政府有权获得初创公司Air Space Intelligence至多10%的股份，该公司为空中交通管理工具的供应商。 美国联邦航空官员已敲定一项协议...",
-            source: "环球市场播报",
-            date: "2027-01-01",
-            tag: "A股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnw0704032.shtml"
-        },
-        {
-            title: "美国国债在月末延续跌势 期货成交量巨大",
-            summary: "在月末临近提前收盘之际，各期限美国国债收益率进一步攀升，日内涨幅均达到至少10个基点，国债期货成交量显著放大。2027年3月到期的10年期美国国债期货在纽约时间12：57至1...",
-            source: "环球市场播报",
-            date: "2027-01-01",
-            tag: "A股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4492501.shtml"
-        },
-        {
-            title: "委内瑞拉原油追踪：2026年出口量达94.3万桶/日，创八年新高",
-            summary: " 根据汇编的港口文件和船舶动态数据，在尼古拉斯·马杜罗下台后的第一年，委内瑞拉原油出口量创下了自2018年以来的最高水平。",
-            source: "环球市场播报",
-            date: "2027-01-01",
-            tag: "A股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamnu0113351.shtml"
-        },
-        {
-            title: "Meta首席AI官就失言风波向员工致歉：不认为人类“愚蠢或可被替代”",
-            summary: "媒体援引一份内部备忘录报道，Meta Platforms首席人工智能官（CAIO）亚历山大·王（Alexandr Wang）周三向员工致歉，针对此前媒体曝光他在一场私人聚会上的争议言论作出回应...",
+            title: "SK集团会长崔泰源瞄准AI模型与代币经济",
+            summary: " SK集团会长崔泰源提出新年愿景：依托集团在人工智能基础设施和电气化领域的竞争力，拓展AI模型与服务以及“代币经济”生态。",
             source: "环球市场播报",
             date: "2027-01-01",
             tag: "行业",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4485267.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5491196.shtml"
         },
         {
-            title: "纽约汇市：彭博美元指数升至2025年3月以来最高 日元逼近163关口",
-            summary: " 彭博美元即期汇率指数升至2025年3月5日以来最高水平，有关特朗普考虑对伊朗发动新一轮军事打击的报道推动原油价格大涨。日元走弱，进一步逼近163日元兑1美元关口。",
+            title: "阿曼苏哈尔港外一艘油轮遭不明抛射物击中发生爆炸，海湾航运警报再响",
+            summary: "据英国海上贸易行动办公室（UKMTO）发布的最新海上安全通报报道，当地时间周五（1月1日），一艘油轮在阿曼北部港口城市苏哈尔（Sohar）近海报告遭到一枚不明抛射物击中并发...",
             source: "环球市场播报",
             date: "2027-01-01",
             tag: "A股",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhamns4479385.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5488677.shtml"
         },
         {
-            title: "油价年末再起波澜 供应过剩预期面临地缘风险考验",
-            summary: "石油市场在2026年收官之际再起波澜。有关美国可能重启对伊朗军事打击的报道推动油价在全年最后一个交易日上涨。尽管预测人士预计新的一年将出现供应过剩...",
+            title: "罕见四连阴却逆势收红！标普500指数2026年全年收涨6.14% 创历史独特纪录",
+            summary: "尽管美国股市在2026年最后四个月陷入了持续的回调低迷，且在年末最后一个交易日全线收跌，但凭借前三季度的强劲积累，标普500指数（S&amp;P...",
+            source: "环球市场播报",
+            date: "2027-01-01",
+            tag: "美股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5487732.shtml"
+        },
+        {
+            title: "美国30年期固定抵押贷款平均利率升至六周新高",
+            summary: " 美国长期住房抵押贷款平均利率升至六周新高，对购房者而言又是一重打击。今年大部分时间房贷利率持续走高，购房者一直承受着高昂借贷成本的压力。",
             source: "环球市场播报",
             date: "2027-01-01",
             tag: "宏观",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0232606.shtml"
+            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyk0431527.shtml"
         },
         {
-            title: "特朗普：尚未就对伊朗发动新打击“做出决定”",
-            summary: "美国总统特朗普表示，尚未就是否重启对伊朗的大规模军事打击做出最终决定。尽管白宫暂未敲定行动时间表，但近期美方密集的高层涉伊磋商、伊朗的强硬反制警告...",
+            title: "道达尔向与阿达尼合资的可再生能源企业追加注资约1.66亿美元",
+            summary: "印度阿达尼绿色能源公司（Adani Green Energy）周五表示，法国道达尔能源（TotalEnergies）的新加坡子公司将向双方的可再生能源合资企业追加投资155亿卢比（约合1...",
             source: "环球市场播报",
             date: "2027-01-01",
-            tag: "宏观",
-            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafew0224320.shtml"
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4223856.shtml"
+        },
+        {
+            title: "亚马逊卫星互联网商业化遇阻，新年首次发射仍需借助竞争对手SpaceX",
+            summary: "亚马逊曾计划于2026年推出与马斯克旗下星链（Starlink）竞争的卫星互联网服务Amazon Leo，但随着2026年结束，该公司仍未公布正式商业运营的具体日期。",
+            source: "环球市场播报",
+            date: "2027-01-01",
+            tag: "A股",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyk0425743.shtml"
+        },
+        {
+            title: "AI芯片狂潮引爆出口奇迹！韩国12月出口同比暴增103.3%，创53年来最强年度表现",
+            summary: "韩国产业通商资源部周五（1月1日）发布的最新贸易数据显示，受全球人工智能基础设施投资激增带动半导体销售额创下历史新高推动，韩国2026年12月出口额较上年同期翻了一倍有...",
+            source: "环球市场播报",
+            date: "2027-01-01",
+            tag: "行业",
+            url: "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyf9844747.shtml"
         },
     ],
 
@@ -765,9 +765,9 @@ In conclusion, while rising crime rates present a complex challenge, addressing 
 
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
     /* ========== 投资推荐总结（2026-08-04 实时） ========== */
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                investmentSummary: {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    investmentSummary: {
         date: "2027-01-01",
-        marketAssessment: "A股方面：上证指数报3610.97点（+0.76%），深证成指报10497.77点（+1.68%），创业板指报2227.20点（+1.45%）。美股方面：标普500报7,252.06（-1.71%），纳斯达克报24,438.27（-2.36%）。",
+        marketAssessment: "A股方面：上证指数报3610.97点（+0.76%），深证成指报10497.77点（+1.68%），创业板指报2227.20点（+1.45%）。美股方面：标普500报7,265.61（-1.53%），纳斯达克报24,493.17（-2.14%）。",
         hotSectors: [
             { name: "横向通用软件", reason: "板块涨幅+11.54%", strength: "强" },
             { name: "软件开发", reason: "板块涨幅+7.67%", strength: "强" },
